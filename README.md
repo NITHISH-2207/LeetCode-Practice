@@ -1,16 +1,4 @@
-# LeetCode Practice
-
-
-Explore my LeetCode profile, coding history, problem-solving progress and earned badges.
-
-**[Visit My LeetCode Profile →](https://leetcode.com/u/NITHISH__SELVARAJ/)**
-
-## Problem Collection
-
-Solutions are organized by topic. Each problem folder contains its corresponding solution and problem documentation.
-
-<!---LeetCode Topics Start-->
-# LeetCode Topics
+# LeetCode
 
 ## Array
 

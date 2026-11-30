@@ -1,4 +1,4 @@
-# LeetCode - https://leetcode.com/u/NITHISH__SELVARAJ/
+# LeetCode - [NITHISH__SELVARAJ](https://leetcode.com/u/NITHISH__SELVARAJ/)
 
 ## Array
 
@@ -15,5 +15,3 @@
 <!---LeetCode Topics End-->
 
 ---
-
-

@@ -16,6 +16,4 @@
 
 ---
 
-<p align="center">
-  <i>Solutions automatically synchronized using <a href="https://github.com/arunbhardwaj/LeetHub-2.0">LeetHub v2</a>.</i>
-</p>
+
